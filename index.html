@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b15">
+  <meta name="description" content="Una felicitación navideña interactiva de 1.º de Sistemas Microinformáticos y Redes.">
+  <title>Navidad.exe · 1.º SMR</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script defer src="js/navidad.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Navidad.exe, inicio"><span class="brand-mark" aria-hidden="true">&gt;_</span><span>navidad<span class="brand-highlight">.exe</span><small>1.º SMR · EFA Oretana</small></span></a>
+      <nav aria-label="Menú principal"><a href="#regalos">Actividades</a><a href="#reto">Reto</a><a href="#felicitacion">Felicitación</a></nav>
+      <button class="snow-toggle" id="snow-toggle" type="button" aria-pressed="true" title="Activar o desactivar nieve"><span aria-hidden="true">❄</span><span id="snow-label">Nieve ON</span></button>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CONEXIÓN ESTABLECIDA · NAVIDAD 2026</p>
+        <h1>¡Feliz<br><span class="gold">Navidad!</span><span class="terminal-caret" aria-hidden="true">_</span></h1>
+        <p class="hero-lead">Esta Navidad, la tecnología también se enciende.</p>
+        <p class="intro">Desde 1.º de Sistemas Microinformáticos y Redes, te invitamos a descubrir lo que aprendemos: seis regalos llenos de código, cables, sistemas y muchas ganas de crear.</p>
+        <div class="hero-actions"><a class="button primary" href="#regalos">Abrir los regalos <span aria-hidden="true">↓</span></a><button type="button" class="button ghost" id="tree-toggle" aria-pressed="true">✦ Apagar luces</button></div>
+        <div class="terminal" aria-label="Estado de la misión navideña"><div class="terminal-top"><span class="terminal-lights"><i></i><i></i><i></i></span><span>smr@navidad:~</span></div><div class="terminal-body"><p><span class="prompt">$</span> iniciar_navidad --modo=SMR</p><p><span class="ok">[ OK ]</span> Espíritu navideño conectado</p><p><span class="ok">[ OK ]</span> 6 actividades listas para descubrir</p><p><span class="ok">[ OK ]</span> Compartiendo ilusión <span class="blinker">_</span></p></div></div>
+      </div>
+      <div class="hero-art" aria-label="Árbol navideño de conexiones informáticas luminosas" role="img"><canvas id="tree" aria-hidden="true" width="800" height="800"></canvas><span class="art-label"><span class="status-dot"></span> RED NAVIDEÑA ONLINE</span><div class="countdown"><span>CUENTA ATRÁS PARA NAVIDAD</span><div id="countdown" aria-live="off"><span><b id="days">00</b><small>DÍAS</small></span><i>:</i><span><b id="hours">00</b><small>HORAS</small></span><i>:</i><span><b id="minutes">00</b><small>MIN</small></span></div><p id="countdown-note">Hasta el 25 de diciembre</p></div></div>
+    </section>
+    <section class="gifts wrap" id="regalos">
+      <div class="section-heading"><div><p class="eyebrow"><span class="tiny-star">✦</span> NUESTRO CURSO, EN SEIS REGALOS</p><h2>Juguetes para <em>mentes curiosas.</em></h2><p>Abre cada regalo y descubre una actividad real que hacemos en SMR.</p></div><div class="progress-box"><span>Regalos abiertos</span><strong id="progress-text">0 / 6</strong><div class="progress-track" role="progressbar" aria-label="Regalos abiertos" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-bar"><i id="progress-fill"></i></div></div></div>
+      <div class="gift-grid">
+        <button class="gift" data-gift="hardware" type="button"><span class="gift-photo"><img src="img/hardware.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">HARDWARE</span><strong>Montamos ordenadores</strong><span>De las piezas al equipo completo.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+        <button class="gift" data-gift="sistemas" type="button"><span class="gift-photo"><img src="img/sistemas.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">SISTEMAS OPERATIVOS</span><strong>Un PC, dos mundos</strong><span>Windows, Debian y arranque dual.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+        <button class="gift" data-gift="redes" type="button"><span class="gift-photo"><img src="img/redes.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">REDES LOCALES</span><strong>Conectamos el mundo</strong><span>De un cable a toda una red LAN.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+        <button class="gift" data-gift="web" type="button"><span class="gift-photo"><img src="img/web.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">APLICACIONES WEB</span><strong>Convertimos ideas en webs</strong><span>HTML, CSS, formularios y JavaScript.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+        <button class="gift" data-gift="seguridad" type="button"><span class="gift-photo"><img src="img/seguridad.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">SEGURIDAD INFORMÁTICA</span><strong>Protegemos los datos</strong><span>Contraseñas, copias y buenas prácticas.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+        <button class="gift" data-gift="robotica" type="button"><span class="gift-photo"><img src="img/robotica.jpg" alt="" loading="lazy" width="512" height="512"></span><span class="gift-content"><span class="gift-kicker">PROGRAMACIÓN Y ROBÓTICA</span><strong>Hacemos que se mueva</strong><span>Arduino, sensores y robots mBot.</span></span><span class="gift-open" aria-hidden="true">↗</span></button>
+      </div>
+      <p class="unlock" id="unlock" aria-live="polite">✦ Descubre los seis regalos para desbloquear una sorpresa navideña.</p>
+    </section>
+    <section class="challenge wrap" id="reto">
+      <div class="challenge-info"><p class="eyebrow"><span class="tiny-star">✦</span> MODO MISIÓN</p><h2>¿Eres un elfo<br><em>informático?</em></h2><p>Santa necesita ayuda en su taller digital. Supera tres preguntas de SMR y comprueba cuánto sabes.</p><div class="chip-row"><span>3 preguntas</span><span>Sin límite de tiempo</span></div></div>
+      <div class="quiz" id="quiz"><div class="quiz-top"><span id="quiz-counter">PREGUNTA 1 DE 3</span><span id="quiz-score">0 aciertos</span></div><div class="quiz-progress" aria-hidden="true"><i></i><i></i><i></i></div><h3 id="question">Cargando pregunta…</h3><div id="answers" class="answers"></div><p id="feedback" class="feedback" aria-live="polite"></p><button class="button primary quiz-next" id="quiz-next" type="button" disabled>Siguiente pregunta →</button></div>
+    </section>
+    <section class="greeting wrap" id="felicitacion">
+      <div class="greeting-box"><div class="greeting-star" aria-hidden="true">✧</div><p class="eyebrow">DE PARTE DE 1.º SMR</p><h2>Que nunca te falte<br><em>una buena conexión.</em></h2><p>Que estas fiestas estén llenas de alegría, salud, momentos en familia y nuevos proyectos. ¡Felices fiestas y un 2027 lleno de oportunidades!</p><form id="greet-form" class="greet-form"><label for="person">Personaliza tu felicitación</label><div><input id="person" maxlength="45" placeholder="Escribe tu nombre" autocomplete="given-name"><button class="button primary" type="submit">¡Felicitar! ✨</button></div></form><div id="personal-greeting" class="personal-greeting" aria-live="polite" hidden></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark">&gt;_</span><span>navidad<span class="brand-highlight">.exe</span></span></a><p>Creado por Rodrigo Arroyo Garres · 1.º SMR · EFA Oretana</p><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <dialog id="gift-dialog" class="gift-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button type="button" class="close" id="close-dialog" aria-label="Cerrar regalo">×</button><img id="dialog-photo" class="dialog-photo" src="img/hardware.jpg" alt=""><span id="dialog-badge" class="dialog-badge"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Así lo ponemos en práctica</h3><ul id="dialog-list"></ul><div id="dialog-example" class="dialog-example"></div><button class="button primary" id="dialog-done" type="button">¡Regalo descubierto! ✓</button></div></dialog>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <noscript><div class="noscript">Activa JavaScript para abrir los regalos, realizar el reto y disfrutar de las animaciones.</div></noscript>
+</body>
+</html>
